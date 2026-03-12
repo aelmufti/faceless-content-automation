@@ -1,0 +1,11 @@
+keyword,avg_interest,current_interest,momentum_pct,trend_direction,volatility,momentum_norm,reddit_norm,opportunity_score
+survival extreme scenarios,0.8,0,3600.0,falling,7.5,100.0,0,35.1
+social psychology manipulation,2.6,9,33.3,rising,9.5,2.735205890373602,0,13.6
+conspiracy theories debunked,1.8,5,-26.5,rising,7.3,1.104445050449959,0,11.9
+dark history facts,7.6,6,3.6,falling,21.3,1.9252795200436323,0,3.3
+ancient civilizations mysteries,6.2,0,-67.0,falling,20.9,0.0,0,0.9
+cults and brainwashing,0.0,0,0.0,falling,0.0,1.8271066266703027,0,0.6
+human brain dark facts,0.0,0,0.0,falling,0.0,1.8271066266703027,0,0.6
+corporate crime scandals,0.0,0,0.0,falling,0.0,1.8271066266703027,0,0.6
+medical mysteries rare diseases,0.0,0,0.0,falling,0.0,1.8271066266703027,0,0.6
+true crime unsolved cases,0.4,0,-64.7,falling,1.4,0.0627215707662939,0,0.1

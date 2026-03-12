@@ -1,0 +1,11 @@
+keyword,avg_interest,current_interest,momentum_pct,trend_direction,volatility,momentum_norm,reddit_norm,opportunity_score
+true crime,78.5,64,2.7,falling,9.8,71.92307692307692,0,52.9
+dark history,38.5,15,10.0,falling,12.8,100.0,0,44.5
+cults,30.4,24,-2.6,falling,4.5,51.53846153846155,0,28.6
+dark psychology,12.6,7,2.0,falling,3.0,69.23076923076923,0,27.9
+corporate fraud,33.5,11,-3.3,falling,12.7,48.84615384615385,0,24.9
+conspiracy theories,22.6,14,-6.8,falling,6.6,35.38461538461538,0,19.3
+survival stories,18.7,8,-6.2,falling,5.9,37.6923076923077,0,18.0
+brain facts,31.3,12,-8.4,falling,11.1,29.230769230769226,0,17.9
+rare diseases,43.6,24,-16.0,falling,15.4,0.0,0,12.5
+ancient mysteries,3.4,3,-10.0,falling,4.2,23.076923076923077,0,9.3
